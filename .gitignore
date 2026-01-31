@@ -1,0 +1,36 @@
+# 
+android/
+caches/
+daemon/
+native/
+
+# Gradle
+.gradle/
+**/build/
+
+
+# Local configuration (SDK path, etc.)
+local.properties
+
+# Logs / OS
+*.log
+.DS_Store
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+
+# Android generated
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+output-metadata.json
+
+# (Optional) Keystore (avoid committing)
+*.jks
+*.keystore
+
+# Additional
+.tmp/
+

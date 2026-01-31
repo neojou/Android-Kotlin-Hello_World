@@ -1,0 +1,52 @@
+# HelloWorld (Android)
+
+一個最小可執行的 Android 範例 App，啟動後會在畫面上顯示 **Hello Android!**  
+用來驗證 Android Studio / Gradle / JDK 環境是否配置正確，並作為後續功能開發的起點。
+
+## 功能
+- 單一畫面顯示文字：`Hello Android!`
+
+## 開發環境
+- Android Studio（任一近期穩定版皆可）
+- JDK 17
+- Gradle：使用 **Gradle Wrapper**（`./gradlew`）統一版本
+
+## 專案結構
+- `app/`：Android app module
+- `gradle/wrapper/`、`gradlew`：Gradle Wrapper（已納入版本控制）
+- `gradle/libs.versions.toml`：版本集中管理（Version Catalog）
+
+## 如何執行
+
+### 1) 直接用 Android Studio
+1. 用 Android Studio 開啟專案根目錄。
+2. 等待 Gradle Sync 完成。
+3. 選擇裝置（模擬器或實機）。
+4. 點 Run，畫面應顯示 `Hello Android!`
+
+### 2) 用命令列（macOS）
+在專案根目錄執行：
+
+```bash
+./gradlew clean
+./gradlew assembleDebug
+```
+
+若要安裝到已連線的實機（需開啟 USB debugging）：
+
+```bash
+./gradlew installDebug
+```
+
+## 連接實機（Sony Xperia / 其他 Android）
+1. 手機開啟「開發人員選項」→ 開啟「USB 偵錯」。
+2. 用可傳輸資料的 USB 線接上電腦。
+3. 手機跳出授權對話框時按「允許」。
+4. 回到 Android Studio 選擇該裝置執行。
+
+## 版本控制注意事項
+已忽略本機/快取產物（例如 IDE 設定、Gradle cache、build 目錄等），確保 clone 後可直接 Sync/Build。  
+不提交 `local.properties`（內含本機 SDK 路徑）。
+
+## License
+MIT
